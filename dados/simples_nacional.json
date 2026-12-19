@@ -1,0 +1,169 @@
+{
+  "tabela": "simples_nacional",
+  "versao": 1,
+  "fonte": "LC nº 123/2006 e LC nº 214/2025, Anexos XVIII a XXII — conferidas no Senado em 19/12/2026",
+  "atualizado_em": "2026-12-19",
+  "vigencias": [
+    {
+      "vigencia_inicio": "2026-01-01",
+      "vigencia_fim": "2026-12-31",
+      "fonte": "LC nº 123/2006, Anexos I a V e art. 18",
+      "dados": {
+        "limite_anual": 4800000,
+        "sublimite": 3600000,
+        "fator_r_percentual": 28,
+        "inss_pro_labore_percentual": 11,
+        "anexos": {
+          "I": [
+            { "ate": 180000, "aliquota": 4.0, "deducao": 0 },
+            { "ate": 360000, "aliquota": 7.3, "deducao": 5940 },
+            { "ate": 720000, "aliquota": 9.5, "deducao": 13860 },
+            { "ate": 1800000, "aliquota": 10.7, "deducao": 22500 },
+            { "ate": 3600000, "aliquota": 14.3, "deducao": 87300 },
+            { "ate": 4800000, "aliquota": 19.0, "deducao": 378000 }
+          ],
+          "II": [
+            { "ate": 180000, "aliquota": 4.5, "deducao": 0 },
+            { "ate": 360000, "aliquota": 7.8, "deducao": 5940 },
+            { "ate": 720000, "aliquota": 10.0, "deducao": 13860 },
+            { "ate": 1800000, "aliquota": 11.2, "deducao": 22500 },
+            { "ate": 3600000, "aliquota": 14.7, "deducao": 85500 },
+            { "ate": 4800000, "aliquota": 30.0, "deducao": 720000 }
+          ],
+          "III": [
+            { "ate": 180000, "aliquota": 6.0, "deducao": 0 },
+            { "ate": 360000, "aliquota": 11.2, "deducao": 9360 },
+            { "ate": 720000, "aliquota": 13.5, "deducao": 17640 },
+            { "ate": 1800000, "aliquota": 16.0, "deducao": 35640 },
+            { "ate": 3600000, "aliquota": 21.0, "deducao": 125640 },
+            { "ate": 4800000, "aliquota": 33.0, "deducao": 648000 }
+          ],
+          "IV": [
+            { "ate": 180000, "aliquota": 4.5, "deducao": 0 },
+            { "ate": 360000, "aliquota": 9.0, "deducao": 8100 },
+            { "ate": 720000, "aliquota": 10.2, "deducao": 12420 },
+            { "ate": 1800000, "aliquota": 14.0, "deducao": 39780 },
+            { "ate": 3600000, "aliquota": 22.0, "deducao": 183780 },
+            { "ate": 4800000, "aliquota": 33.0, "deducao": 828000 }
+          ],
+          "V": [
+            { "ate": 180000, "aliquota": 15.5, "deducao": 0 },
+            { "ate": 360000, "aliquota": 18.0, "deducao": 4500 },
+            { "ate": 720000, "aliquota": 19.5, "deducao": 9900 },
+            { "ate": 1800000, "aliquota": 20.5, "deducao": 17100 },
+            { "ate": 3600000, "aliquota": 23.0, "deducao": 62100 },
+            { "ate": 4800000, "aliquota": 30.5, "deducao": 540000 }
+          ]
+        }
+      }
+    },
+    {
+      "vigencia_inicio": "2027-01-01",
+      "vigencia_fim": "2028-12-31",
+      "fonte": "LC nº 214/2025, Anexos XVIII a XXII",
+      "dados": {
+        "limite_anual": 4800000,
+        "sublimite": 3600000,
+        "fator_r_percentual": 28,
+        "inss_pro_labore_percentual": 11,
+        "anexos": {
+          "I": [
+            { "ate": 180000, "aliquota": 4.0, "deducao": 0 },
+            { "ate": 360000, "aliquota": 7.3, "deducao": 5940 },
+            { "ate": 720000, "aliquota": 9.5, "deducao": 13860 },
+            { "ate": 1800000, "aliquota": 10.7, "deducao": 22500 },
+            { "ate": 3600000, "aliquota": 14.3, "deducao": 87300 },
+            { "ate": 4800000, "aliquota": 18.9, "deducao": 378000 }
+          ],
+          "II": [
+            { "ate": 180000, "aliquota": 4.5, "deducao": 0 },
+            { "ate": 360000, "aliquota": 7.8, "deducao": 5940 },
+            { "ate": 720000, "aliquota": 10.0, "deducao": 13860 },
+            { "ate": 1800000, "aliquota": 11.2, "deducao": 22500 },
+            { "ate": 3600000, "aliquota": 14.7, "deducao": 85500 },
+            { "ate": 4800000, "aliquota": 29.9, "deducao": 720000 }
+          ],
+          "III": [
+            { "ate": 180000, "aliquota": 6.0, "deducao": 0 },
+            { "ate": 360000, "aliquota": 11.2, "deducao": 9360 },
+            { "ate": 720000, "aliquota": 13.5, "deducao": 17640 },
+            { "ate": 1800000, "aliquota": 16.0, "deducao": 35640 },
+            { "ate": 3600000, "aliquota": 21.0, "deducao": 125640 },
+            { "ate": 4800000, "aliquota": 32.9, "deducao": 648000 }
+          ],
+          "IV": [
+            { "ate": 180000, "aliquota": 4.5, "deducao": 0 },
+            { "ate": 360000, "aliquota": 9.0, "deducao": 8100 },
+            { "ate": 720000, "aliquota": 10.2, "deducao": 12420 },
+            { "ate": 1800000, "aliquota": 14.0, "deducao": 39780 },
+            { "ate": 3600000, "aliquota": 22.0, "deducao": 183780 },
+            { "ate": 4800000, "aliquota": 32.9, "deducao": 828000 }
+          ],
+          "V": [
+            { "ate": 180000, "aliquota": 15.5, "deducao": 0 },
+            { "ate": 360000, "aliquota": 18.0, "deducao": 4500 },
+            { "ate": 720000, "aliquota": 19.5, "deducao": 9900 },
+            { "ate": 1800000, "aliquota": 20.5, "deducao": 17100 },
+            { "ate": 3600000, "aliquota": 23.0, "deducao": 62100 },
+            { "ate": 4800000, "aliquota": 30.4, "deducao": 540000 }
+          ]
+        },
+        "observacao": "Em 2027, a CBS e o IBS entram no Simples, e a empresa pode optar por recolhê-los por fora do DAS. Pergunte ao contador qual opção compensa."
+      }
+    },
+    {
+      "vigencia_inicio": "2029-01-01",
+      "vigencia_fim": null,
+      "fonte": "LC nº 214/2025, Anexos XVIII a XXII",
+      "dados": {
+        "limite_anual": 4800000,
+        "sublimite": 3600000,
+        "fator_r_percentual": 28,
+        "inss_pro_labore_percentual": 11,
+        "anexos": {
+          "I": [
+            { "ate": 180000, "aliquota": 4.0, "deducao": 0 },
+            { "ate": 360000, "aliquota": 7.3, "deducao": 5940 },
+            { "ate": 720000, "aliquota": 9.5, "deducao": 13860 },
+            { "ate": 1800000, "aliquota": 10.7, "deducao": 22500 },
+            { "ate": 3600000, "aliquota": 14.3, "deducao": 87300 },
+            { "ate": 4800000, "aliquota": 19.0, "deducao": 378000 }
+          ],
+          "II": [
+            { "ate": 180000, "aliquota": 4.5, "deducao": 0 },
+            { "ate": 360000, "aliquota": 7.8, "deducao": 5940 },
+            { "ate": 720000, "aliquota": 10.0, "deducao": 13860 },
+            { "ate": 1800000, "aliquota": 11.2, "deducao": 22500 },
+            { "ate": 3600000, "aliquota": 14.7, "deducao": 85500 },
+            { "ate": 4800000, "aliquota": 30.0, "deducao": 720000 }
+          ],
+          "III": [
+            { "ate": 180000, "aliquota": 6.0, "deducao": 0 },
+            { "ate": 360000, "aliquota": 11.2, "deducao": 9360 },
+            { "ate": 720000, "aliquota": 13.5, "deducao": 17640 },
+            { "ate": 1800000, "aliquota": 16.0, "deducao": 35640 },
+            { "ate": 3600000, "aliquota": 21.0, "deducao": 125640 },
+            { "ate": 4800000, "aliquota": 33.0, "deducao": 648000 }
+          ],
+          "IV": [
+            { "ate": 180000, "aliquota": 4.5, "deducao": 0 },
+            { "ate": 360000, "aliquota": 9.0, "deducao": 8100 },
+            { "ate": 720000, "aliquota": 10.2, "deducao": 12420 },
+            { "ate": 1800000, "aliquota": 14.0, "deducao": 39780 },
+            { "ate": 3600000, "aliquota": 22.0, "deducao": 183780 },
+            { "ate": 4800000, "aliquota": 33.0, "deducao": 828000 }
+          ],
+          "V": [
+            { "ate": 180000, "aliquota": 15.5, "deducao": 0 },
+            { "ate": 360000, "aliquota": 18.0, "deducao": 4500 },
+            { "ate": 720000, "aliquota": 19.5, "deducao": 9900 },
+            { "ate": 1800000, "aliquota": 20.5, "deducao": 17100 },
+            { "ate": 3600000, "aliquota": 23.0, "deducao": 62100 },
+            { "ate": 4800000, "aliquota": 30.5, "deducao": 540000 }
+          ]
+        },
+        "observacao": "Em 2027, a CBS e o IBS entram no Simples, e a empresa pode optar por recolhê-los por fora do DAS. Pergunte ao contador qual opção compensa."
+      }
+    }
+  ]
+}

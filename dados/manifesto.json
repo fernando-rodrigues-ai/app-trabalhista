@@ -1,6 +1,6 @@
 {
   "esquema": 1,
-  "gerado_em": "2026-12-19T08:17:09.700929",
+  "gerado_em": "2026-12-19T10:46:36.409805",
   "tabelas": [
     {
       "id": "salario_minimo",
@@ -51,6 +51,22 @@
       "obrigatoria": true
     },
     {
+      "id": "mei",
+      "arquivo": "mei.json",
+      "versao": 1,
+      "vigencia_inicio": "2026-01-01",
+      "sha256": "1378e789720d98e6f7f6293e1d070ff03982c22a09e5da522b0e46536bf47685",
+      "obrigatoria": true
+    },
+    {
+      "id": "simples_nacional",
+      "arquivo": "simples_nacional.json",
+      "versao": 1,
+      "vigencia_inicio": "2026-01-01",
+      "sha256": "e71aed6282895c4ed6660b35e3b2e5fb1632610231c1e0b8a148796c57de4497",
+      "obrigatoria": true
+    },
+    {
       "id": "cct_presets",
       "arquivo": "cct_presets.json",
       "versao": 1,
@@ -61,9 +77,9 @@
     {
       "id": "novidades",
       "arquivo": "novidades.json",
-      "versao": 1,
+      "versao": 2,
       "vigencia_inicio": "2026-01-01",
-      "sha256": "3cc8e8be8c31f3e29bf8a2bd0d30b023e74561dc6676a797e12a8df55d01638e",
+      "sha256": "541ab61e45df83e5774829f37d98ca62c3af434dbc3af8c213cf7994f8084d3c",
       "obrigatoria": false
     }
   ]

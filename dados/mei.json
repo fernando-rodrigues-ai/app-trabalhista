@@ -1,0 +1,54 @@
+{
+  "tabela": "mei",
+  "versao": 1,
+  "fonte": "LC nº 123/2006, art. 18-A (com a LC nº 238/2026) e Lei nº 8.212/1991, art. 21, § 2º — conferidas no Planalto em 19/12/2026",
+  "atualizado_em": "2026-12-19",
+  "vigencias": [
+    {
+      "vigencia_inicio": "2026-01-01",
+      "vigencia_fim": "2026-12-31",
+      "fonte": "LC nº 123/2006, art. 18-A",
+      "dados": {
+        "limite_anual": 81000.00,
+        "limite_mensal_abertura": 6750.00,
+        "excesso_percentual": 20,
+        "inss_percentual": 5,
+        "icms": 1.00,
+        "iss": 5.00,
+        "dia_vencimento": 20,
+        "aviso_excesso": "Passou do limite em até 20%. Comunique o excesso no Portal do Simples Nacional. Segundo a Receita, quem faz isso volta a ser MEI automaticamente em 1º/01/2027, já com o novo limite.",
+        "aviso_excesso_maior": "Passou do limite em mais de 20%: em regra, a saída do MEI é retroativa, com impostos a pagar. Quem comunicou e faturou até R$ 110 mil em 2026 (proporcional no ano de abertura) pode pedir a volta ao MEI de 4 a 29/01/2027, no Portal do Simples Nacional. Procure um contador."
+      }
+    },
+    {
+      "vigencia_inicio": "2027-01-01",
+      "vigencia_fim": "2027-12-31",
+      "fonte": "LC nº 123/2006, art. 18-A, com a redação da LC nº 238/2026",
+      "dados": {
+        "limite_anual": 110000.00,
+        "limite_mensal_abertura": 9166.67,
+        "excesso_percentual": 20,
+        "inss_percentual": 5,
+        "icms": 1.00,
+        "iss": 5.00,
+        "dia_vencimento": 20,
+        "observacao": "A LC nº 238/2026 (art. 3º) condiciona este aumento à previsão nas leis orçamentárias. Confirme antes de contar com ele."
+      }
+    },
+    {
+      "vigencia_inicio": "2028-01-01",
+      "vigencia_fim": null,
+      "fonte": "LC nº 123/2006, art. 18-A, com a redação da LC nº 238/2026",
+      "dados": {
+        "limite_anual": 140000.00,
+        "limite_mensal_abertura": 11666.67,
+        "excesso_percentual": 20,
+        "inss_percentual": 5,
+        "icms": 1.00,
+        "iss": 5.00,
+        "dia_vencimento": 20,
+        "observacao": "A LC nº 238/2026 (art. 3º) condiciona este aumento à previsão nas leis orçamentárias. Confirme antes de contar com ele."
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "tabela": "novidades",
-  "versao": 1,
+  "versao": 2,
   "fonte": "Planalto (texto da EC nº 141/2026, Decreto nº 13.173/2026 e Lei nº 15.270/2025)",
   "atualizado_em": "2026-12-19",
   "vigencias": [
@@ -25,6 +25,14 @@
             "resumo": "O decreto fixa o divisor 210 para a jornada de 42 horas e 200 para a de 40 horas. Com o mesmo salário e um divisor menor, a hora normal, a hora extra e o adicional noturno valem mais.",
             "fonte": "Decreto nº 13.173/2026, art. 5º",
             "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D13173.htm"
+          },
+          {
+            "id": "lc238_mei",
+            "data": "2026-10-21",
+            "titulo": "Limite do MEI sobe para R$ 110 mil em 2027",
+            "resumo": "O limite anual passa de R$ 81 mil para R$ 110 mil em 2027 e R$ 140 mil a partir de 2028. Quem passou do limite em 2026 sem chegar a R$ 110 mil pode continuar MEI; em alguns casos, é preciso pedir de 4 a 29 de janeiro de 2027.",
+            "fonte": "LC nº 238/2026 e orientação da Receita Federal de 18/12/2026",
+            "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=c89ad002-be81-401e-8b4f-9fdbd0879fd7"
           },
           {
             "id": "ec141_40h",
