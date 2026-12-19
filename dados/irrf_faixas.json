@@ -1,0 +1,62 @@
+{
+  "tabela": "irrf_faixas",
+  "versao": 4,
+  "fonte": "Receita Federal — tabela progressiva mensal — conferida na Receita e no Planalto em 19/12/2026",
+  "atualizado_em": "2026-12-19",
+  "vigencias": [
+    {
+      "vigencia_inicio": "2024-02-01",
+      "vigencia_fim": "2025-04-30",
+      "fonte": "MP nº 1.206/2024 / Lei nº 14.848/2024",
+      "dados": {
+        "faixas": [
+          { "ate": 2259.20, "aliquota": 0.0, "deducao": 0.00 },
+          { "ate": 2826.65, "aliquota": 7.5, "deducao": 169.44 },
+          { "ate": 3751.05, "aliquota": 15.0, "deducao": 381.44 },
+          { "ate": 4664.68, "aliquota": 22.5, "deducao": 662.77 },
+          { "ate": null, "aliquota": 27.5, "deducao": 896.00 }
+        ],
+        "deducao_dependente": 189.59,
+        "desconto_simplificado": 564.80,
+        "redutor": []
+      }
+    },
+    {
+      "vigencia_inicio": "2025-05-01",
+      "vigencia_fim": "2025-12-31",
+      "fonte": "MP nº 1.294/2025 / Lei nº 15.191/2025",
+      "dados": {
+        "faixas": [
+          { "ate": 2428.80, "aliquota": 0.0, "deducao": 0.00 },
+          { "ate": 2826.65, "aliquota": 7.5, "deducao": 182.16 },
+          { "ate": 3751.05, "aliquota": 15.0, "deducao": 394.16 },
+          { "ate": 4664.68, "aliquota": 22.5, "deducao": 675.49 },
+          { "ate": null, "aliquota": 27.5, "deducao": 908.73 }
+        ],
+        "deducao_dependente": 189.59,
+        "desconto_simplificado": 607.20,
+        "redutor": []
+      }
+    },
+    {
+      "vigencia_inicio": "2026-01-01",
+      "vigencia_fim": null,
+      "fonte": "Lei nº 15.191/2025 (tabela) e Lei nº 15.270/2025 (redução até R$ 7.350)",
+      "dados": {
+        "faixas": [
+          { "ate": 2428.80, "aliquota": 0.0, "deducao": 0.00 },
+          { "ate": 2826.65, "aliquota": 7.5, "deducao": 182.16 },
+          { "ate": 3751.05, "aliquota": 15.0, "deducao": 394.16 },
+          { "ate": 4664.68, "aliquota": 22.5, "deducao": 675.49 },
+          { "ate": null, "aliquota": 27.5, "deducao": 908.73 }
+        ],
+        "deducao_dependente": 189.59,
+        "desconto_simplificado": 607.20,
+        "redutor": [
+          { "ate": 5000.00, "tipo": "fixo", "valor": 312.89 },
+          { "ate": 7350.00, "tipo": "linear", "a": 978.62, "b": 0.133145 }
+        ]
+      }
+    }
+  ]
+}

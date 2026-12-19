@@ -1,0 +1,52 @@
+{
+  "tabela": "seguro_desemprego",
+  "versao": 3,
+  "fonte": "MTE / CODEFAT — tabela anual do seguro-desemprego — conferida no MTE em 19/12/2026",
+  "atualizado_em": "2026-12-19",
+  "vigencias": [
+    {
+      "vigencia_inicio": "2025-01-11",
+      "vigencia_fim": "2026-01-10",
+      "fonte": "Lei nº 7.998/1990; tabela MTE de 11/01/2025",
+      "dados": {
+        "faixas": [
+          { "ate": 2138.76, "parcela_fixa": 0.00, "multiplicador": 0.8, "excedente_de": 0.00 },
+          { "ate": 3564.96, "parcela_fixa": 1711.01, "multiplicador": 0.5, "excedente_de": 2138.76 },
+          { "ate": null, "parcela_fixa": 2424.11, "multiplicador": 0.0, "excedente_de": 0.00 }
+        ],
+        "valor_minimo_salario_minimo": true,
+        "solicitacoes": [
+          { "ordem": 1, "carencia_meses": 12, "janela_meses": 18,
+            "parcelas": [ { "min_meses": 12, "parcelas": 4 }, { "min_meses": 24, "parcelas": 5 } ] },
+          { "ordem": 2, "carencia_meses": 9, "janela_meses": 12,
+            "parcelas": [ { "min_meses": 9, "parcelas": 3 }, { "min_meses": 12, "parcelas": 4 }, { "min_meses": 24, "parcelas": 5 } ] },
+          { "ordem": 3, "carencia_meses": 6, "janela_meses": 6,
+            "parcelas": [ { "min_meses": 6, "parcelas": 3 }, { "min_meses": 12, "parcelas": 4 }, { "min_meses": 24, "parcelas": 5 } ] }
+        ],
+        "domestico": { "carencia_meses": 15, "janela_meses": 24, "parcelas": 3, "valor_salario_minimo": true }
+      }
+    },
+    {
+      "vigencia_inicio": "2026-01-11",
+      "vigencia_fim": null,
+      "fonte": "Lei nº 7.998/1990 e Resolução CODEFAT nº 957/2022; tabela MTE de 11/01/2026",
+      "dados": {
+        "faixas": [
+          { "ate": 2222.17, "parcela_fixa": 0.00, "multiplicador": 0.8, "excedente_de": 0.00 },
+          { "ate": 3703.99, "parcela_fixa": 1777.74, "multiplicador": 0.5, "excedente_de": 2222.17 },
+          { "ate": null, "parcela_fixa": 2518.65, "multiplicador": 0.0, "excedente_de": 0.00 }
+        ],
+        "valor_minimo_salario_minimo": true,
+        "solicitacoes": [
+          { "ordem": 1, "carencia_meses": 12, "janela_meses": 18,
+            "parcelas": [ { "min_meses": 12, "parcelas": 4 }, { "min_meses": 24, "parcelas": 5 } ] },
+          { "ordem": 2, "carencia_meses": 9, "janela_meses": 12,
+            "parcelas": [ { "min_meses": 9, "parcelas": 3 }, { "min_meses": 12, "parcelas": 4 }, { "min_meses": 24, "parcelas": 5 } ] },
+          { "ordem": 3, "carencia_meses": 6, "janela_meses": 6,
+            "parcelas": [ { "min_meses": 6, "parcelas": 3 }, { "min_meses": 12, "parcelas": 4 }, { "min_meses": 24, "parcelas": 5 } ] }
+        ],
+        "domestico": { "carencia_meses": 15, "janela_meses": 24, "parcelas": 3, "valor_salario_minimo": true }
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "tabela": "cct_presets",
+  "versao": 1,
+  "fonte": "Exemplos ilustrativos RodriguesTech. Não reproduzem convenção registrada; confira no Mediador (MTE).",
+  "atualizado_em": "2026-12-19",
+  "vigencias": [
+    {
+      "vigencia_inicio": "2026-01-01",
+      "vigencia_fim": null,
+      "fonte": "Exemplos a conferir no Mediador (MTE)",
+      "dados": {
+        "presets": [
+          {
+            "id": "exemplo_comercio",
+            "nome": "Comércio varejista (exemplo)",
+            "categoria": "Empregados no comércio",
+            "he_util": 60, "he_sabado": 60, "he_domingo_feriado": 100,
+            "adicional_noturno": 20,
+            "base_insalubridade": "salario_minimo",
+            "tempo_percentual": 0, "tempo_anos": 1,
+            "banco_horas_meses": 6,
+            "domingos_folga_mes": 2,
+            "observacoes": "Exemplo a conferir. Trabalho em domingos e feriados costuma ter cláusula própria."
+          },
+          {
+            "id": "exemplo_metalurgicos",
+            "nome": "Metalúrgicos (exemplo)",
+            "categoria": "Trabalhadores nas indústrias metalúrgicas",
+            "he_util": 50, "he_sabado": 60, "he_domingo_feriado": 100,
+            "adicional_noturno": 30,
+            "base_insalubridade": "salario_minimo",
+            "tempo_percentual": 0, "tempo_anos": 1,
+            "banco_horas_meses": 6,
+            "observacoes": "Exemplo a conferir. Algumas bases pagam adicional noturno acima dos 20% da CLT."
+          },
+          {
+            "id": "exemplo_construcao",
+            "nome": "Construção civil (exemplo)",
+            "categoria": "Trabalhadores na construção civil",
+            "he_util": 60, "he_sabado": 60, "he_domingo_feriado": 100,
+            "adicional_noturno": 20,
+            "base_insalubridade": "salario_minimo",
+            "tempo_percentual": 0, "tempo_anos": 1,
+            "banco_horas_meses": 6,
+            "observacoes": "Exemplo a conferir. O piso varia conforme a função (servente, meio-oficial, oficial)."
+          },
+          {
+            "id": "exemplo_vigilantes",
+            "nome": "Vigilantes (exemplo)",
+            "categoria": "Vigilância e segurança privada",
+            "he_util": 60, "he_sabado": 60, "he_domingo_feriado": 100,
+            "adicional_noturno": 20,
+            "base_insalubridade": "salario_minimo",
+            "tempo_percentual": 0, "tempo_anos": 1,
+            "banco_horas_meses": 6,
+            "observacoes": "Exemplo a conferir. O adicional de periculosidade de 30% é previsto em lei para a categoria (Lei 12.740/2012)."
+          },
+          {
+            "id": "exemplo_domesticas",
+            "nome": "Trabalhadores domésticos (exemplo)",
+            "categoria": "Empregados domésticos",
+            "he_util": 50, "he_sabado": 50, "he_domingo_feriado": 100,
+            "adicional_noturno": 20,
+            "base_insalubridade": "salario_minimo",
+            "tempo_percentual": 0, "tempo_anos": 1,
+            "banco_horas_meses": 12,
+            "observacoes": "Exemplo a conferir. Regras próprias na LC 150/2015 e, em alguns estados, piso regional."
+          }
+        ]
+      }
+    }
+  ]
+}

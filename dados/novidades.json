@@ -1,0 +1,49 @@
+{
+  "tabela": "novidades",
+  "versao": 1,
+  "fonte": "Planalto (texto da EC nº 141/2026, Decreto nº 13.173/2026 e Lei nº 15.270/2025)",
+  "atualizado_em": "2026-12-19",
+  "vigencias": [
+    {
+      "vigencia_inicio": "2026-01-01",
+      "vigencia_fim": null,
+      "fonte": "Planalto",
+      "dados": {
+        "itens": [
+          {
+            "id": "ec141_42h",
+            "data": "2026-12-16",
+            "titulo": "Fim da escala 6x1: já valem 42 horas e 2 folgas por semana",
+            "resumo": "Desde 16/12/2026, a jornada normal máxima é de 42 horas semanais, com dois dias de repouso semanal remunerado, um deles preferencialmente aos domingos. O salário não pode ser reduzido por causa da mudança.",
+            "fonte": "EC nº 141/2026, arts. 2º, 6º e 10",
+            "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+          },
+          {
+            "id": "decreto13173_divisores",
+            "data": "2026-11-19",
+            "titulo": "Valor da hora sobe: divisor passa a 210 e depois a 200",
+            "resumo": "O decreto fixa o divisor 210 para a jornada de 42 horas e 200 para a de 40 horas. Com o mesmo salário e um divisor menor, a hora normal, a hora extra e o adicional noturno valem mais.",
+            "fonte": "Decreto nº 13.173/2026, art. 5º",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D13173.htm"
+          },
+          {
+            "id": "ec141_40h",
+            "data": "2026-10-16",
+            "titulo": "Jornada cai para 40 horas em dezembro de 2027",
+            "resumo": "A segunda etapa começa um ano depois da primeira: em 16/12/2027 o limite passa a 40 horas semanais. Acompanhe a contagem regressiva na aba Escala.",
+            "fonte": "EC nº 141/2026, art. 6º, II",
+            "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+          },
+          {
+            "id": "lei15270_irrf",
+            "data": "2026-01-01",
+            "titulo": "Imposto de Renda: quem ganha até R$ 5.000 por mês não paga",
+            "resumo": "Desde janeiro de 2026, um redutor zera o imposto mensal de quem recebe até R$ 5.000 e diminui o de quem recebe até R$ 7.350. A regra também vale para o 13º salário.",
+            "fonte": "Lei nº 15.270/2025",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm"
+          }
+        ]
+      }
+    }
+  ]
+}

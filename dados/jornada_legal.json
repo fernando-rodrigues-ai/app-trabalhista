@@ -1,0 +1,74 @@
+{
+  "tabela": "jornada_legal",
+  "versao": 3,
+  "fonte": "CF/88 art. 7º, XIII; CLT; EC nº 141/2026 (DOU 16/10/2026); Decreto nº 13.173/2026",
+  "atualizado_em": "2026-12-19",
+  "vigencias": [
+    {
+      "vigencia_inicio": "1988-10-05",
+      "vigencia_fim": "2026-12-15",
+      "fonte": "CF/88 art. 7º, XIII (44 h semanais)",
+      "dados": {
+        "limite_semanal_horas": 44,
+        "limite_diario_horas": 8,
+        "divisor_mensal": 220,
+        "folgas_semanais_minimas": 1,
+        "domingo_preferencial": true,
+        "intervalo_min_acima_6h_minutos": 60,
+        "intervalo_min_4_a_6h_minutos": 15,
+        "interjornada_min_horas": 11,
+        "noturno_inicio": "22:00",
+        "noturno_fim": "05:00",
+        "hora_noturna_minutos": 52.5,
+        "adicional_noturno_percentual": 20,
+        "hora_extra_percentual_minimo": 50,
+        "hora_extra_domingo_feriado_percentual": 100,
+        "tolerancia_diaria_minutos": 10
+      }
+    },
+    {
+      "vigencia_inicio": "2026-12-16",
+      "vigencia_fim": "2027-12-15",
+      "fonte": "EC nº 141/2026, arts. 6º, I e 10, I (2 meses após a publicação): 42 h e 2 folgas; divisor 210: Decreto nº 13.173/2026, art. 5º",
+      "dados": {
+        "limite_semanal_horas": 42,
+        "limite_diario_horas": 8,
+        "divisor_mensal": 210,
+        "folgas_semanais_minimas": 2,
+        "domingo_preferencial": true,
+        "intervalo_min_acima_6h_minutos": 60,
+        "intervalo_min_4_a_6h_minutos": 15,
+        "interjornada_min_horas": 11,
+        "noturno_inicio": "22:00",
+        "noturno_fim": "05:00",
+        "hora_noturna_minutos": 52.5,
+        "adicional_noturno_percentual": 20,
+        "hora_extra_percentual_minimo": 50,
+        "hora_extra_domingo_feriado_percentual": 100,
+        "tolerancia_diaria_minutos": 10
+      }
+    },
+    {
+      "vigencia_inicio": "2027-12-16",
+      "vigencia_fim": null,
+      "fonte": "EC nº 141/2026, art. 6º, II (1 ano depois): 40 h; divisor 200: Decreto nº 13.173/2026, art. 5º",
+      "dados": {
+        "limite_semanal_horas": 40,
+        "limite_diario_horas": 8,
+        "divisor_mensal": 200,
+        "folgas_semanais_minimas": 2,
+        "domingo_preferencial": true,
+        "intervalo_min_acima_6h_minutos": 60,
+        "intervalo_min_4_a_6h_minutos": 15,
+        "interjornada_min_horas": 11,
+        "noturno_inicio": "22:00",
+        "noturno_fim": "05:00",
+        "hora_noturna_minutos": 52.5,
+        "adicional_noturno_percentual": 20,
+        "hora_extra_percentual_minimo": 50,
+        "hora_extra_domingo_feriado_percentual": 100,
+        "tolerancia_diaria_minutos": 10
+      }
+    }
+  ]
+}

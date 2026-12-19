@@ -1,0 +1,26 @@
+{
+  "tabela": "salario_minimo",
+  "versao": 4,
+  "fonte": "gov.br — Decretos presidenciais do salário mínimo, conferidos no Planalto em 19/12/2026",
+  "atualizado_em": "2026-12-19",
+  "vigencias": [
+    {
+      "vigencia_inicio": "2024-01-01",
+      "vigencia_fim": "2024-12-31",
+      "fonte": "Decreto nº 11.864/2023",
+      "dados": { "valor": 1412.00 }
+    },
+    {
+      "vigencia_inicio": "2025-01-01",
+      "vigencia_fim": "2025-12-31",
+      "fonte": "Decreto nº 12.342/2024",
+      "dados": { "valor": 1518.00 }
+    },
+    {
+      "vigencia_inicio": "2026-01-01",
+      "vigencia_fim": null,
+      "fonte": "Decreto nº 12.797/2025",
+      "dados": { "valor": 1621.00 }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "tabela": "inss_faixas",
+  "versao": 4,
+  "fonte": "INSS / Portarias Interministeriais MPS/MF — conferidas no gov.br em 19/12/2026",
+  "atualizado_em": "2026-12-19",
+  "vigencias": [
+    {
+      "vigencia_inicio": "2024-01-01",
+      "vigencia_fim": "2024-12-31",
+      "fonte": "Portaria Interministerial MPS/MF nº 2/2024",
+      "dados": {
+        "faixas": [
+          { "ate": 1412.00, "aliquota": 7.5 },
+          { "ate": 2666.68, "aliquota": 9.0 },
+          { "ate": 4000.03, "aliquota": 12.0 },
+          { "ate": 7786.02, "aliquota": 14.0 }
+        ]
+      }
+    },
+    {
+      "vigencia_inicio": "2025-01-01",
+      "vigencia_fim": "2025-12-31",
+      "fonte": "Portaria Interministerial MPS/MF nº 6/2025",
+      "dados": {
+        "faixas": [
+          { "ate": 1518.00, "aliquota": 7.5 },
+          { "ate": 2793.88, "aliquota": 9.0 },
+          { "ate": 4190.83, "aliquota": 12.0 },
+          { "ate": 8157.41, "aliquota": 14.0 }
+        ]
+      }
+    },
+    {
+      "vigencia_inicio": "2026-01-01",
+      "vigencia_fim": null,
+      "fonte": "Portaria Interministerial MPS/MF nº 13/2026",
+      "dados": {
+        "faixas": [
+          { "ate": 1621.00, "aliquota": 7.5 },
+          { "ate": 2902.84, "aliquota": 9.0 },
+          { "ate": 4354.27, "aliquota": 12.0 },
+          { "ate": 8475.55, "aliquota": 14.0 }
+        ]
+      }
+    }
+  ]
+}

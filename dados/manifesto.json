@@ -1,0 +1,70 @@
+{
+  "esquema": 1,
+  "gerado_em": "2026-12-19T08:17:09.700929",
+  "tabelas": [
+    {
+      "id": "salario_minimo",
+      "arquivo": "salario_minimo.json",
+      "versao": 4,
+      "vigencia_inicio": "2026-01-01",
+      "sha256": "4dd142b7740bfc0a44b65c8843135bf2984a784d24e29d08a1a69dd31b365c1a",
+      "obrigatoria": true
+    },
+    {
+      "id": "inss_faixas",
+      "arquivo": "inss_faixas.json",
+      "versao": 4,
+      "vigencia_inicio": "2026-01-01",
+      "sha256": "d9b101adbb8986930f087e6003784bb9945b6dbbecd30bca7687ae6d661a93bd",
+      "obrigatoria": true
+    },
+    {
+      "id": "irrf_faixas",
+      "arquivo": "irrf_faixas.json",
+      "versao": 4,
+      "vigencia_inicio": "2026-01-01",
+      "sha256": "ed8e39b4465f9a775d9034f96e4bcb95bc1109351c544e0bf70311a401bbe07b",
+      "obrigatoria": true
+    },
+    {
+      "id": "jornada_legal",
+      "arquivo": "jornada_legal.json",
+      "versao": 3,
+      "vigencia_inicio": "2026-12-16",
+      "sha256": "60a92ae581ac2f44b0d688589fd470d7c6187d9a06caf2ceb59aa6a8f86960ed",
+      "obrigatoria": true
+    },
+    {
+      "id": "seguro_desemprego",
+      "arquivo": "seguro_desemprego.json",
+      "versao": 3,
+      "vigencia_inicio": "2026-01-11",
+      "sha256": "9d5e99ea67b47853316c3ca8642fc35f91fab0422a3836ac31c582f9e3df98b0",
+      "obrigatoria": true
+    },
+    {
+      "id": "fgts",
+      "arquivo": "fgts.json",
+      "versao": 2,
+      "vigencia_inicio": "2020-04-01",
+      "sha256": "7906419622565162497feaf582c95549fab49efdfc9bf2fe5b55015d44c4c463",
+      "obrigatoria": true
+    },
+    {
+      "id": "cct_presets",
+      "arquivo": "cct_presets.json",
+      "versao": 1,
+      "vigencia_inicio": "2026-01-01",
+      "sha256": "89ac8262719c7e4e626cfe8659a6b1c6c037cb8a24f2109006ef82e498afb71c",
+      "obrigatoria": false
+    },
+    {
+      "id": "novidades",
+      "arquivo": "novidades.json",
+      "versao": 1,
+      "vigencia_inicio": "2026-01-01",
+      "sha256": "3cc8e8be8c31f3e29bf8a2bd0d30b023e74561dc6676a797e12a8df55d01638e",
+      "obrigatoria": false
+    }
+  ]
+}
