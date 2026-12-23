@@ -95,6 +95,7 @@
             <button type="submit">Quero ser avisado</button>
           </form>
           <p class="msg" id="msg" role="status"></p>
+          <p style="color:var(--muted);font-size:.85rem;margin-top:6px">Seu e-mail é usado só para avisar do lançamento.</p>
         </div>
       </div>
 
@@ -165,7 +166,7 @@
   const PLAY_STORE_URL = "";
   // 2) Cole aqui o endereço do formulário da lista de espera
   //    (ex.: endpoint do Formspree ou do Google Forms).
-  const WAITLIST_FORM_ACTION = "";
+  const WAITLIST_FORM_ACTION = "https://formsubmit.co/ajax/fernandorodrigues.mkt@hotmail.com";
   // ======================================
 
   const ctaText = document.getElementById("cta-text");
@@ -195,7 +196,11 @@
       const response = await fetch(WAITLIST_FORM_ACTION, {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify({ email: email, origem: "pagina-app-trabalhista" })
+        body: JSON.stringify({
+          email: email,
+          _subject: "Novo cadastro — Lista de espera App Trabalhista",
+          origem: new URLSearchParams(location.search).get("utm_source") || "pagina-app-trabalhista"
+        })
       });
       msg.textContent = response.ok
         ? "Pronto. Você será avisado no lançamento."
