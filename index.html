@@ -1,20 +1,210 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>App Trabalhista</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App Trabalhista — rescisão, férias, 13º e horas extras | Rodrigues Tech</title>
+<meta name="description" content="Calcule rescisão, férias, 13º salário e horas extras, compare CLT com PJ e controle seu ponto. Sem login e sem anúncios.">
+<meta property="og:title" content="App Trabalhista — Rodrigues Tech">
+<meta property="og:description" content="Rescisão, férias, 13º, horas extras, CLT x PJ e cartão de ponto. Sem login, sem anúncios.">
+<meta property="og:type" content="website">
 <style>
-:root{color-scheme:light dark}
-body{font:17px/1.6 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:2rem 1.25rem}
-h1{line-height:1.2}h2{margin-top:2rem}h1,h2,a{color:#0f5c4a}body{background:#f4f7f6;color:#16211e}
-@media(prefers-color-scheme:dark){body{background:#0e1513;color:#e3eae7}h1,h2,a{color:#8ad3bc}}
+  :root{
+    --navy:#07182e; --navy2:#0b2340; --teal:#19d3c5; --teal-dark:#0aa79b;
+    --white:#ffffff; --muted:#b8c7da; --card:#0e2a4a; --line:#1c3d63;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--navy);color:var(--white);line-height:1.55}
+  a{color:var(--teal)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.02em}
+  .logo{width:42px;height:42px;border-radius:11px;background:linear-gradient(135deg,var(--teal),#1287c9);display:grid;place-items:center;font-weight:900;color:#04222b}
+  .brand small{display:block;font-weight:600;color:var(--muted);font-size:.78rem}
+  .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;padding:44px 0 64px}
+  .eyebrow{color:var(--teal);font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;margin-bottom:14px}
+  h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.08;margin-bottom:18px}
+  h1 span{color:var(--teal)}
+  .lead{color:var(--muted);font-size:1.13rem;max-width:34rem;margin-bottom:26px}
+  .badges{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+  .badge{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font-size:.9rem;font-weight:650}
+  .cta-box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;max-width:30rem}
+  .cta-box p{color:var(--muted);margin-bottom:14px}
+  .cta-box strong{color:var(--white)}
+  form{display:flex;gap:10px;flex-wrap:wrap}
+  input[type=email]{flex:1 1 220px;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--navy);color:var(--white);font-size:1rem}
+  input[type=email]:focus{outline:2px solid var(--teal);outline-offset:1px}
+  button,.btn{padding:14px 22px;border:0;border-radius:12px;background:var(--teal);color:#04222b;font-weight:850;font-size:1rem;cursor:pointer;text-decoration:none;display:inline-block}
+  button:hover,.btn:hover{background:var(--teal-dark);color:#fff}
+  .msg{margin-top:12px;font-size:.95rem;color:var(--teal);min-height:1.4em}
+  .phone{justify-self:center;width:min(300px,86vw);aspect-ratio:9/19;background:#04101f;border:1px solid var(--line);border-radius:38px;padding:18px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+  .phone .notch{width:96px;height:22px;background:#000;border-radius:999px;margin:0 auto 20px}
+  .phone h3{font-size:1.25rem;margin-bottom:4px}
+  .phone .sub{color:var(--muted);font-size:.88rem;margin-bottom:18px}
+  .row{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 15px;margin-bottom:10px;display:flex;justify-content:space-between;gap:12px}
+  .row span{color:var(--muted);font-size:.92rem}
+  .row b{white-space:nowrap}
+  .total{background:linear-gradient(135deg,var(--teal),#1287c9);color:#04222b;border-radius:16px;padding:17px;margin-top:16px}
+  .total span{font-weight:700;font-size:.9rem}
+  .total b{display:block;font-size:1.65rem}
+  .note{color:var(--muted);font-size:.78rem;margin-top:12px;text-align:center}
+  section{padding:54px 0}
+  h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin-bottom:12px}
+  .section-lead{color:var(--muted);max-width:42rem;margin-bottom:30px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+  .card .icon{font-size:1.7rem;margin-bottom:12px}
+  .card h3{margin-bottom:8px}
+  .card p{color:var(--muted)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;counter-reset:step}
+  .step{background:var(--navy2);border:1px solid var(--line);border-radius:18px;padding:24px}
+  .step::before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--teal);color:#04222b;font-weight:900;margin-bottom:14px}
+  .step p{color:var(--muted)}
+  details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:12px}
+  summary{cursor:pointer;font-weight:750}
+  details p{color:var(--muted);margin-top:10px}
+  .final{text-align:center;background:var(--navy2);border:1px solid var(--line);border-radius:24px;padding:44px 24px;margin-bottom:64px}
+  .final p{color:var(--muted);margin:0 auto 24px;max-width:34rem}
+  footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:.92rem}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  @media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:24px}.phone{order:-1;width:min(250px,78vw)}}
 </style>
 </head>
 <body>
-<h1>App Trabalhista</h1>
-<p>Cartão de ponto pessoal, escala 5x2 e calculadoras trabalhistas para quem trabalha com carteira assinada.</p>
-<p><a href="privacidade.html">Política de privacidade</a> · <a href="termos.html">Termos de uso</a></p>
-<p>RodriguesTech: <a href="mailto:fernandorodrigues.mkt@hotmail.com">fernandorodrigues.mkt@hotmail.com</a></p>
+<div class="wrap">
+  <header>
+    <div class="brand"><div class="logo">RT</div><div>Rodrigues Tech<small>Apps, sistemas e agentes de IA</small></div></div>
+    <a href="https://fernando-rodrigues-ai.github.io/">Site da Rodrigues Tech</a>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <p class="eyebrow">App Trabalhista</p>
+        <h1>Seus direitos trabalhistas, <span>calculados na hora.</span></h1>
+        <p class="lead">Rescisão, férias, 13º salário e horas extras sem planilha e sem chute. Compare CLT com PJ e controle seu próprio ponto, direto do celular.</p>
+        <div class="badges">
+          <span class="badge">Sem login</span>
+          <span class="badge">Sem anúncios</span>
+          <span class="badge">Direto ao ponto</span>
+        </div>
+        <div class="cta-box" id="cta">
+          <p id="cta-text"><strong>Em aprovação na Google Play.</strong><br>Deixe seu e-mail e seja avisado no lançamento.</p>
+          <form id="waitlist" novalidate>
+            <input type="email" id="email" name="email" placeholder="Seu melhor e-mail" autocomplete="email" required>
+            <button type="submit">Quero ser avisado</button>
+          </form>
+          <p class="msg" id="msg" role="status"></p>
+        </div>
+      </div>
+
+      <div class="phone" aria-label="Exemplo ilustrativo da tela de cálculo de rescisão">
+        <div class="notch"></div>
+        <h3>Rescisão</h3>
+        <p class="sub">Exemplo ilustrativo</p>
+        <div class="row"><span>Saldo de salário</span><b>R$ 1.800</b></div>
+        <div class="row"><span>Aviso prévio</span><b>R$ 3.000</b></div>
+        <div class="row"><span>Férias + 1/3</span><b>R$ 2.000</b></div>
+        <div class="row"><span>13º proporcional</span><b>R$ 1.500</b></div>
+        <div class="row"><span>FGTS + multa 40%</span><b>R$ 4.200</b></div>
+        <div class="total"><span>Total estimado</span><b>R$ 12.500</b></div>
+        <p class="note">Valores fictícios, só para ilustrar.</p>
+      </div>
+    </div>
+
+    <section>
+      <h2>O que o app calcula</h2>
+      <p class="section-lead">As contas que todo trabalhador precisa conferir, reunidas num app só.</p>
+      <div class="grid">
+        <article class="card"><div class="icon">🧾</div><h3>Rescisão</h3><p>Saldo de salário, aviso prévio, férias, 13º proporcional e FGTS com a multa, item a item.</p></article>
+        <article class="card"><div class="icon">🏖️</div><h3>Férias</h3><p>Valor das férias com o terço constitucional, com ou sem abono pecuniário.</p></article>
+        <article class="card"><div class="icon">🎄</div><h3>13º salário</h3><p>Quanto você recebe em cada parcela, conforme os meses trabalhados no ano.</p></article>
+        <article class="card"><div class="icon">⏰</div><h3>Horas extras</h3><p>Hora extra com adicional de 50% ou 100% e reflexo no descanso semanal.</p></article>
+        <article class="card"><div class="icon">⚖️</div><h3>CLT x PJ</h3><p>Compare a proposta PJ com o salário CLT considerando férias, 13º, FGTS e benefícios.</p></article>
+        <article class="card"><div class="icon">🕐</div><h3>Cartão de ponto</h3><p>Registre entrada, saída e intervalos e tenha seu próprio controle de jornada.</p></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Como funciona</h2>
+      <p class="section-lead">Sem cadastro, sem enrolação.</p>
+      <div class="steps">
+        <div class="step"><h3>Escolha o cálculo</h3><p>Rescisão, férias, 13º, horas extras ou a comparação CLT x PJ.</p></div>
+        <div class="step"><h3>Informe os dados</h3><p>Salário, datas e os valores que você já tem no holerite ou na carteira.</p></div>
+        <div class="step"><h3>Veja item a item</h3><p>O resultado detalhado, para você conferir cada verba separadamente.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Perguntas frequentes</h2>
+      <details><summary>O app é gratuito?</summary><p>Ele foi feito para ser simples: sem login e sem anúncios, com plano Pro opcional por assinatura na Google Play. As condições completas ficam na página do app na loja, no lançamento.</p></details>
+      <details><summary>Preciso criar conta?</summary><p>Não. O App Trabalhista funciona sem login: abriu, calculou.</p></details>
+      <details><summary>Os valores são exatos?</summary><p>Os cálculos são estimativas com base nos dados informados e nas regras gerais da CLT. Convenção coletiva, acordos e particularidades do seu contrato podem mudar o valor final — confira sempre com o RH ou um contador.</p></details>
+      <details><summary>Quando lança?</summary><p>O app está em análise na Google Play. Deixe seu e-mail nesta página para ser avisado assim que estiver disponível.</p></details>
+    </section>
+
+    <div class="final">
+      <h2>Confira suas contas antes de assinar qualquer papel.</h2>
+      <p>Entre para a lista e receba o aviso de lançamento do App Trabalhista.</p>
+      <a class="btn" href="#cta">Quero ser avisado</a>
+    </div>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© Rodrigues Tech — Fernando Rodrigues</span>
+    <span><a href="privacidade.html">Política de privacidade</a> · <a href="termos.html">Termos de uso</a> · <a href="mailto:fernandorodrigues.mkt@hotmail.com">fernandorodrigues.mkt@hotmail.com</a></span>
+  </div>
+</footer>
+
+<script>
+  // ===== CONFIGURAÇÃO DO LANÇAMENTO =====
+  // 1) Quando a Google Play aprovar, cole aqui o link do app.
+  //    A página troca sozinha o formulário pelo botão de download.
+  const PLAY_STORE_URL = "";
+  // 2) Cole aqui o endereço do formulário da lista de espera
+  //    (ex.: endpoint do Formspree ou do Google Forms).
+  const WAITLIST_FORM_ACTION = "";
+  // ======================================
+
+  const ctaText = document.getElementById("cta-text");
+  const form = document.getElementById("waitlist");
+  const msg = document.getElementById("msg");
+
+  if (PLAY_STORE_URL) {
+    ctaText.innerHTML = "<strong>Disponível na Google Play.</strong><br>Baixe e faça suas contas em minutos.";
+    form.innerHTML = '<a class="btn" href="' + PLAY_STORE_URL + '" target="_blank" rel="noopener">Baixar na Google Play</a>';
+    document.querySelector(".final .btn").outerHTML =
+      '<a class="btn" href="' + PLAY_STORE_URL + '" target="_blank" rel="noopener">Baixar na Google Play</a>';
+  }
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const email = document.getElementById("email").value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      msg.textContent = "Confira o e-mail digitado.";
+      return;
+    }
+    if (!WAITLIST_FORM_ACTION) {
+      msg.textContent = "A lista abre em instantes. Volte daqui a pouco.";
+      return;
+    }
+    msg.textContent = "Enviando...";
+    try {
+      const response = await fetch(WAITLIST_FORM_ACTION, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ email: email, origem: "pagina-app-trabalhista" })
+      });
+      msg.textContent = response.ok
+        ? "Pronto. Você será avisado no lançamento."
+        : "Não consegui registrar agora. Tente de novo em instantes.";
+      if (response.ok) form.reset();
+    } catch (error) {
+      msg.textContent = "Não consegui registrar agora. Tente de novo em instantes.";
+    }
+  });
+</script>
 </body>
 </html>
